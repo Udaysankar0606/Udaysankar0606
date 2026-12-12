@@ -27,7 +27,6 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="200" src="https://github.com/Udaysankar0606/Udaysankar0606/blob/main/coding.gif?raw=true">
 
 - 🎓 **Education:** B.Tech CSE (AI & ML) Undergraduate
 - 🔭 **Currently Working On:** AI-driven innovation projects, Python ML pipelines, and full-stack web applications.
