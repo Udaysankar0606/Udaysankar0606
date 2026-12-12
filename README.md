@@ -1,15 +1,4 @@
-<!-- <h1 align="center">Hi 🤗, I'm Uday Sankar</h1>
-<h3 align="center">AIML Student | Tech Enthusiast | Prompt Engineer </h3>
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;AIML+Student;Tech+Enthusiast;Prompt+Engineer;Building+Projects"/>
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Udaysankar0606&label=Profile+Views&color=0e75b6&style=for-the-badge" />
-</p>
-
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"> -->
 <h1 align="center">Hi 🤗, I'm Uday Sankar</h1>
 <h3 align="center">AIML Student | Tech Enthusiast | Prompt Engineer </h3>
 
@@ -33,11 +22,13 @@
   </a>
 </p>
 
+
 ---
 
 ### 👨‍💻 About Me
 
-<!-- <img align="right" alt="Coding" width="350" src="https://github.com/Udaysankar0606/Udaysankar0606/blob/main/coding.gif?raw=true"> -->
+<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+
 
 - 🎓 **Education:** B.Tech CSE (AI & ML) Undergraduate
 - 🔭 **Currently Working On:** AI-driven innovation projects, Python ML pipelines, and full-stack web applications.
